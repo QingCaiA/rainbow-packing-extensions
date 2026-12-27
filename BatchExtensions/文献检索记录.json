@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-27",
+  "scope": "选录公开检索式与相关命中。打开返回表示本轮核对原文相关段落。搜索命中不保证有全文。",
+  "search": [
+    "anti Ramsey numbers doubly edge-critical graphs Jiang Pikhurko Type 1",
+    "vertex disjoint rainbow cliques e(G) c(G) Kritschgau rainbow triangles packing conjecture anti Ramsey clique tiling general graphs",
+    "\"rainbow\" \"anti-Ramsey\" vertex-disjoint copies graphs tilings noncomplete graphs packing book graph rainbow cliques independent",
+    "\"vertex disjoint rainbow\" cliques general graphs packing Kritschgau rainbow triangles new results 2026",
+    "anti-Ramsey numbers tilings tF rainbow partial tiling graphs 2026 vertex disjoint copies rainbow book graph",
+    "彩虹团 点不交 反拉姆齐数 边染色图 色数 三角形 不交子图",
+    "\"vertex-disjoint rainbow\" \"cliques\" anti Ramsey disjoint copies graphs minimum color degree 2026 rainbow packing",
+    "\"Note on vertex disjoint rainbow triangles\" conjecture 1.4 2026 rainbow triangles Kritschgau general graph e(G)+c(G) arxiv",
+    "anti-Ramsey \"doubly edge-critical\" graphs rainbow packing copies \"tiling\" extension Jiang Pikhurko 2026",
+    "anti-Ramsey numbers complete graph join independent set kite \"book graphs\" rainbow clique multiple copies",
+    "\"vertex-disjoint\" \"rainbow cliques\" \"e(G)\" edge colored packing rainbow K4 independent 2026 \"Kritschgau\" arxiv",
+    "\"arXiv:2402.18053\" \"rainbow\" color number edge disjoint triangles conjecture 2026 clique packing c(G) e(G)"
+  ],
+  "literature_search": [
+    "vertex disjoint rainbow cliques number of edges and colors e(G)+c(G) rainbow packing Kritschgau",
+    "anti Ramsey numbers edge colored graphs rainbow doubly edge critical packing vertex-disjoint rainbow copies graphs cliques"
+  ],
+  "open_failed": [
+    "https://arxiv.org/abs/2608.29525",
+    "https://arxiv.org/pdf/2608.29525"
+  ],
+  "items": [
+    {
+      "title": "Note on vertex disjoint rainbow triangles in edge-colored graphs",
+      "url": "https://arxiv.org/abs/2402.18053",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Anti-Ramsey Numbers of Expansions of Doubly Edge-critical Graphs in Uniform Hypergraphs",
+      "url": "https://arxiv.org/abs/2405.11207",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Anti-Ramsey number for independent cliques",
+      "url": "https://arxiv.org/abs/2612.37521",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Tight bounds for rainbow partial $F$-tiling in edge-colored complete hypergraphs",
+      "url": "https://arxiv.org/abs/2406.14083",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Anti‐Ramsey numbers of doubly edge‐critical graphs",
+      "url": "https://pikhurko.github.io/E/JiangPikhurko09jgt.pdf",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Note on vertex disjoint rainbow triangles in edge-colored graphs",
+      "url": "https://arxiv.org/pdf/2402.18053",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Tight bounds for rainbow partial $F$-tiling in edge-colored complete hypergraphs",
+      "url": "https://arxiv.org/pdf/2406.14083",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Vertex-disjoint rainbow odd cycles of prescribed lengths",
+      "url": "https://arxiv.org/abs/2612.12595",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Anti-Ramsey Number for Suspension of Edge-Critical Graphs",
+      "url": "https://arxiv.org/abs/2608.29525",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Toward a rainbow Corr\\'{a}di--Hajnal Theorem \\RNum{1}",
+      "url": "https://arxiv.org/pdf/2510.04018",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Anti-Ramsey number for independent cliques",
+      "url": "https://arxiv.org/pdf/2612.37521",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Vertex-disjoint rainbow odd cycles of prescribed lengths",
+      "url": "https://arxiv.org/pdf/2612.12595",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Liu, Peng, Yang (2308.07405)",
+      "url": "https://arxiv.org/pdf/2308.07405",
+      "method": "原文打开返回"
+    },
+    {
+      "title": "Anti-Ramsey number of intersecting cliques",
+      "url": "https://arxiv.org/abs/2507.13165",
+      "method": "搜索命中"
+    },
+    {
+      "title": "Anti-Ramsey numbers for disjoint copies of graphs",
+      "url": "https://opuscula.agh.edu.pl/vol37/4/art/opuscula_math_3729.pdf",
+      "method": "原文打开返回"
+    }
+  ]
+}

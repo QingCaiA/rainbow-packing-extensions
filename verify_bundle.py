@@ -8,6 +8,6 @@ for line in (root/'BUNDLE.sha256').read_text(encoding='utf8').splitlines():
     if n in seen or not p.is_relative_to(root) or p.is_symlink() or hashlib.sha256(p.read_bytes()).hexdigest()!=h:
         raise SystemExit('Bad file '+n)
     seen.add(n)
-actual={p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts}
+actual={p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file() and '.git' not in p.relative_to(root).parts and '__pycache__' not in p.parts}
 if not seen or actual!=seen|{'BUNDLE.sha256'}:raise SystemExit('Inventory differs')
 print('PASS',len(seen),'files checked. This is an integrity check only.')

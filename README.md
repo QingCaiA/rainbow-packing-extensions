@@ -1,3 +1,15 @@
+## [Version 2 · 团上共接与可变漏接的逐片彩虹混合打包](BatchExtensions/README.md)
+
+**Exact extremal bounds for vertex-disjoint rainbow packings with shared and variable clique neighbourhoods**
+
+In general edge-coloured simple hosts of sufficiently large order, we give the exact maximum edge-plus-colour count for avoiding a prescribed list of vertex-disjoint, individually rainbow clique extensions, with equality cases and near-extremal equivalence. Colours may repeat across pieces. Sharpness concerns two specified attachment rules, not the order cutoff. The fixed single-piece complete-host case overlaps Jiang and Pikhurko (2009).
+
+This software archive contains Lean 4.19.0 sources, Chinese mathematical notes and verification records. Formal verification covers the stated Lean declarations. QingCaiA directed the research. OpenAI Codex developed proofs, code and documentation. Gemini Helium provided static review of selected materials. No independent human peer review or claim of priority.
+
+[Report](BatchExtensions/研究结论.md) · [Reproduction](BatchExtensions/Lean/README.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-packing-extensions/tree/6700339cc81079c2786195a32e7021bb1362b0a5)
+
+---
+
 # 一般边染色图中的逐片彩虹团与有序扩张混合打包
 
 **Exact extremal results for vertex-disjoint rainbow cliques and ordered extensions**
