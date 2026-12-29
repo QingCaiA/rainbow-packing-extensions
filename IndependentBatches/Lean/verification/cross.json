@@ -1,0 +1,22 @@
+{
+  "localSlots": 189,
+  "slots": 1008,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "emptyStderrFiles": 60,
+  "unmodifiedSources": true,
+  "pythonChecks": true,
+  "preResearchSHA256": [
+    {
+      "file": "查新裁决.md",
+      "sha256": "490833aa9302996e3228ce69118d96d2cb21e0a9479658009bfab9878a108121"
+    },
+    {
+      "file": "留出问题.md",
+      "sha256": "2778fae2b044d31cfcd86dd26208705686cbcdcaf858107b7a7041bb631cf5b2"
+    }
+  ]
+}

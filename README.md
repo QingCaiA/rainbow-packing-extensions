@@ -1,3 +1,15 @@
+## [Rainbow clique packings with independent batches and sparse tails](IndependentBatches/README.md)
+
+逐片彩虹团打包的独立批次扩张与指定团延拓
+
+In edge-coloured simple graphs, seek vertex-disjoint copies of the targets in a list. Each copy must be rainbow, with colours reusable across copies. Each target extends a clique by an independent batch and a sparse ordered tail. Above an explicit host order, a two-pair partition test gives the maximum of edge count plus colour count minus n(n−1)/2 over n-vertex hosts avoiding the list, with equality cases. Extending prescribed cliques uses an additional triple test and vertex-loss hypotheses. Lean covers these sufficient conditions and extremal results. General necessity arguments for repeated identical targets are given separately on paper.
+
+OpenAI Codex generated mathematical arguments, Lean code and documentation. Gemini Helium assisted with literature searches and static review of drafts. This software release includes a technical report. It has not undergone human peer review and makes no claim of priority.
+
+[Report and source](IndependentBatches/README.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-packing-extensions/tree/6a94ab4466b9a4ac3e5bea2594e2f67231195587)
+
+---
+
 ## [Version 2 · 团上共接与可变漏接的逐片彩虹混合打包](BatchExtensions/README.md)
 
 **Exact extremal bounds for vertex-disjoint rainbow packings with shared and variable clique neighbourhoods**

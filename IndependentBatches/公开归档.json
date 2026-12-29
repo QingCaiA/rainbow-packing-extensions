@@ -1,0 +1,20 @@
+{
+  "25656486": {
+    "url": "https://zenodo.org/api/records/25656486/files/rainbow-packing-frontier-5bb3c7e4faf4.zip/content",
+    "md5": "4c3b6afb912959f55e8b05a00a336d0b",
+    "sha256": "46073130be04a5eb4b600c23a77694de13a5d9faee4376f84b0c57e9d1f16581",
+    "files": 63
+  },
+  "25681087": {
+    "url": "https://zenodo.org/api/records/25681087/files/02-rainbow-packing-extensions.zip/content",
+    "md5": "afcf48586711bf9efba22e3e46239c16",
+    "sha256": "7b4f974d511b1563e95570aa7d9b0e7b31cda5e60a7cc08f1116e2de498e6b1a",
+    "files": 104
+  },
+  "25684633": {
+    "url": "https://zenodo.org/api/records/25684633/files/rainbow-packing-extensions-v2.zip/content",
+    "md5": "542ace8576c90010f2a393c5b8ebbcf4",
+    "sha256": "459fb733bfe065eb0987594de3f9a95a0253c255193b2111be561ef0b3cb8e37",
+    "files": 102
+  }
+}

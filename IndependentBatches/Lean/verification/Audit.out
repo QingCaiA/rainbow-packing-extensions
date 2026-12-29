@@ -1,0 +1,127 @@
+'Pack.Blocks.anchored_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.anchored_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.meet_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.two_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.triple_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.shrink' depends on axioms: [propext, Quot.sound]
+'Pack.Blocks.dodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.fourth_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.free_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.path_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.path_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.match_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.fuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.align_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.restrict_pool' depends on axioms: [propext, Quot.sound]
+'Pack.Blocks.one_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.place_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.place_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.arbitrary_rainbow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.choose_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.raw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.clean_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.cap_meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.find_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.no_fault' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.flexible_room' depends on axioms: [propext, Quot.sound]
+'Pack.Blocks.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.begin_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pack.Blocks.exact_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.Blocks.Plan (both : Bool) (d r s : ℕ) (L : ℕ → Finset ℕ) : Prop
+Pack.Blocks.PairTest (d u : ℕ) (L : ℕ → Finset ℕ) : Prop
+Pack.Blocks.TripleTest (d u : ℕ) (L : ℕ → Finset ℕ) : Prop
+Pack.Blocks.assigned.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {d r t z : ℕ} (hd : 2 ≤ d)
+  (loss : ∀ x ∈ S, ↑S.card - ↑t ≤ Pack.score G S - Pack.score G (S.erase x)) (space : (d - 1) * (t + r) + z < S.card)
+  (room : Pack.Blocks.Room d (t + r + z) r S.card) {m : ℕ} (J : Fin m → Finset V) (a : Fin m → ℕ)
+  (P : Fin m → ℕ → Finset ℕ) (B : Finset V) (bs : B ⊆ S) (avail : B.card + ∑ i, a i ≤ z)
+  (base : ∀ (i : Fin m), J i ⊆ S ∧ Disjoint (J i) B ∧ (J i).card = d + 2 ∧ Pack.Bright G (J i))
+  (sep : ∀ (i j : Fin m), i ≠ j → Disjoint (J i) (J j)) (fit : ∀ (i : Fin m), Pack.Blocks.Plan true d r (a i) (P i)) :
+  ∃ U ⊆ S,
+    Disjoint U B ∧
+      U.card = ∑ i, a i ∧
+        ∃ f,
+          (∀ (i : Fin m), f i ⊆ U ∧ (f i).card = a i ∧ Pack.Blocks.WithRoot G (a i) (P i) (f i) (d + 2) (J i)) ∧
+            ∀ (i j : Fin m), i ≠ j → Disjoint (f i) (f j)
+Pack.Blocks.free_root.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S J B : Finset V} {d r s t z : ℕ}
+  {L : ℕ → Finset ℕ} (hd : 2 ≤ d) (fit : Pack.Blocks.Plan false d r s L)
+  (loss : ∀ x ∈ S, ↑S.card - ↑t ≤ Pack.score G S - Pack.score G (S.erase x)) (bs : B ⊆ S) (js : J ⊆ S)
+  (jb : Disjoint J B) (sz : J.card = d + 2) (br : Pack.Bright G J) (avail : B.card + s ≤ z)
+  (space : (d - 1) * (t + r) + z < S.card) (room : Pack.Blocks.Flexible d (t + r + z) r z S.card) :
+  ∃ U ⊆ S, Disjoint U B ∧ U.card = s ∧ Pack.CopyOn G s L U
+Pack.Blocks.exact_list.{u_1} {V : Type u_1} [LinearOrder V] {d r k n : ℕ} {a : Fin (k + 1) → ℕ}
+  {P : Fin (k + 1) → ℕ → Finset ℕ} (hd : 2 ≤ d) (fit : ∀ (i : Fin (k + 1)), Pack.Blocks.Plan false d r (a i) (P i))
+  (hn : Pack.Blocks.threshold d r k (∑ i, a i) ≤ n) :
+  (∃ F,
+      Pack.Complete F (Finset.range n) ∧
+        ¬Pack.Mixed F (Finset.range n) a P ∧ Pack.score F (Finset.range n) = Pack.boundR d k n) ∧
+    ∀ (F : Pack.Graph V) (D : Finset V),
+      D.card = n →
+        (¬Pack.Mixed F D a P → Pack.score F D ≤ Pack.boundR d k n) ∧
+          (¬Pack.Mixed F D a P ∧ Pack.score F D = Pack.boundR d k n ↔ Pack.BalancedHost F D d k) ∧
+            (Pack.boundR d k n < Pack.score F D + ↑(Pack.batchL d r k (∑ i, a i)) →
+              (Pack.Mixed F D a P ↔ Pack.HasTiles (Pack.Bright F) (d + 2) D (k + 1)))
+Pack.Blocks.near.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {d r k : ℕ}
+  {a : Fin (k + 1) → ℕ} {P : Fin (k + 1) → ℕ → Finset ℕ} (hd : 2 ≤ d)
+  (fit : ∀ (i : Fin (k + 1)), Pack.Blocks.Plan false d r (a i) (P i))
+  (hn : Pack.Blocks.threshold d r k (∑ i, a i) ≤ S.card)
+  (near : Pack.boundR d k S.card < Pack.score G S + ↑(Pack.batchL d r k (∑ i, a i))) :
+  Pack.Mixed G S a P ↔ Pack.HasTiles (Pack.Bright G) (d + 2) S (k + 1)
+Pack.Blocks.path_exact.{u_1} {V : Type u_1} [LinearOrder V] {n k : ℕ} {a : Fin (k + 1) → ℕ}
+  {P : Fin (k + 1) → ℕ → Finset ℕ} (fit : ∀ (i : Fin (k + 1)), Pack.Blocks.PathBatch (a i) (P i))
+  (hn : Pack.Blocks.threshold 3 (Finset.univ.sup a) k (∑ i, a i) ≤ n) :
+  (∃ F,
+      Pack.Complete F (Finset.range n) ∧
+        ¬Pack.Mixed F (Finset.range n) a P ∧ Pack.score F (Finset.range n) = Pack.boundR 3 k n) ∧
+    ∀ (F : Pack.Graph V) (D : Finset V),
+      D.card = n →
+        (¬Pack.Mixed F D a P → Pack.score F D ≤ Pack.boundR 3 k n) ∧
+          (¬Pack.Mixed F D a P ∧ Pack.score F D = Pack.boundR 3 k n ↔ Pack.BalancedHost F D 3 k) ∧
+            (Pack.boundR 3 k n < Pack.score F D + ↑(Pack.batchL 3 (Finset.univ.sup a) k (∑ i, a i)) →
+              (Pack.Mixed F D a P ↔ Pack.HasTiles (Pack.Bright F) 5 D (k + 1)))
+def Pack.Blocks.Plan : Bool → ℕ → ℕ → ℕ → (ℕ → Finset ℕ) → Prop :=
+fun both d r s L =>
+  d + 2 ≤ s ∧
+    s ≤ r ∧
+      (∀ i < d + 2, L i = Finset.range i) ∧
+        ∃ u,
+          d + 2 ≤ u ∧
+            u ≤ s ∧
+              (∀ (i : ℕ), d + 2 ≤ i → i < u → L i ⊆ Finset.range (d + 2)) ∧
+                Pack.Blocks.PairTest d u L ∧
+                  (both = true → Pack.Blocks.TripleTest d u L) ∧
+                    ∀ (i : ℕ), u ≤ i → i < s → L i ⊆ Finset.range i ∧ (L i).card ≤ d - 1
+def Pack.Blocks.PairTest : ℕ → ℕ → (ℕ → Finset ℕ) → Prop :=
+fun d u L =>
+  ∃ X ⊆ Finset.range (d + 2),
+    X.card = d - 2 ∧
+      ∃ A ⊆ Finset.range (d + 2) \ X,
+        A.card = 2 ∧ ∀ (i : ℕ), d + 2 ≤ i → i < u → (∃ x ∈ X, x ∉ L i) ∨ L i ⊆ X ∪ A ∨ L i ⊆ Finset.range (d + 2) \ A
+def Pack.Blocks.TripleTest : ℕ → ℕ → (ℕ → Finset ℕ) → Prop :=
+fun d u L => ∃ X ⊆ Finset.range (d + 2), X.card = d - 1 ∧ ∀ (i : ℕ), d + 2 ≤ i → i < u → (∃ x ∈ X, x ∉ L i) ∨ L i ⊆ X
+def Pack.Blocks.WithRoot.{u_1} : {V : Type u_1} →
+  [inst : LinearOrder V] → Pack.Graph V → ℕ → (ℕ → Finset ℕ) → Finset V → ℕ → Finset V → Prop :=
+fun {V} [LinearOrder V] G s L J D K =>
+  ∃ f, Finset.image f (Finset.range s) = J ∧ Pack.Realizes G s L f ∧ Finset.image f (Finset.range D) = K
+def Pack.Blocks.threshold : ℕ → ℕ → ℕ → ℕ → ℕ :=
+fun d r k z =>
+  let t := Pack.Blocks.stopAt d r k z;
+  let b := 2 * d * Pack.batchL d r k z;
+  t + 1 + (t * t + b - 1) / b
