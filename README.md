@@ -1,3 +1,18 @@
+# Individually rainbow clique packings and ordered extensions
+
+In an edge-coloured simple graph, the target copies must be vertex-disjoint. Each copy has distinct edge colours, but colours may recur across copies. The extremal results require the host order bounds in each study.
+
+**逐片彩虹团打包与有序扩张**　在边染色简单图中，各副本顶点不交，单个副本内的边色两两不同，不同副本可以重色。各项极值结论都要求宿主阶数达到相应范围。
+
+| Study · 专题 | Scope · 适用范围 |
+| --- | --- |
+| [Ordered extensions · 有序扩张](#base-results) | Sharp edge-plus-colour bounds and equality cases for avoiding the specified lists of targets.<br>求规避指定目标列表时边数与色数之和的紧界，并刻画等号情形。 |
+| [Batch attachments · 批次连接](BatchExtensions/README.md) | Extremal results and near-extremal equivalence for the specified attachment rules. Sharpness of these rules does not imply an optimal order cutoff.<br>在给定连接规则下讨论极值和近极值等价性。连接规则的尖锐性不表示宿主阶数门槛最优。 |
+| [Independent batches · 独立批次](IndependentBatches/README.md) | An independent batch and a sparse ordered tail extend each clique. The two-pair partition test yields extremal results. Sufficient conditions for extending prescribed cliques include a triple test and vertex-loss hypotheses. Lean covers the sufficient conditions and extremal results. General necessity for repeated identical targets is treated on paper.<br>每个团接上独立批次和稀疏有序余部。两对划分检验给出极值结果。延拓指定团的充分条件包括三元检验和顶点损失假设。Lean 核验充分条件与极值结果，重复同型目标的一般必要性另有纸笔论证。 |
+
+<details>
+<summary>Study notes and verification · 研究说明与核验范围</summary>
+
 ## [Rainbow clique packings with independent batches and sparse tails](IndependentBatches/README.md)
 
 逐片彩虹团打包的独立批次扩张与指定团延拓
@@ -20,9 +35,11 @@ This software archive contains Lean 4.19.0 sources, Chinese mathematical notes a
 
 [Report](BatchExtensions/研究结论.md) · [Reproduction](BatchExtensions/Lean/README.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-packing-extensions/tree/6700339cc81079c2786195a32e7021bb1362b0a5)
 
----
+</details>
 
-# 一般边染色图中的逐片彩虹团与有序扩张混合打包
+## Base results
+
+**一般边染色图中的逐片彩虹团与有序扩张混合打包**
 
 **Exact extremal results for vertex-disjoint rainbow cliques and ordered extensions**
 
